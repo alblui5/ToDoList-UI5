@@ -35,7 +35,7 @@ function (MessageToast,Controller,JSONModel,Fragment) {
                 {Boton:3, Status:false}
 
             ]; */
-
+            var i=0;
         },
 
         //Boton para agregar tareas
